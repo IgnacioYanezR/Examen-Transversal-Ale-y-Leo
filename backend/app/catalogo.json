@@ -1,0 +1,92 @@
+[
+  {
+    "codigo": "ART-001",
+    "nombre": "Jarrón Tierra",
+    "categoria": "Cerámica",
+    "descripcion": "Jarrón de arcilla en tonos terracota, modelado a mano. Una pieza cálida para flores secas. Alto: 22 cm.",
+    "precio": 18990,
+    "stock": 50,
+    "imagenNombre": "Jarrón"
+  },
+  {
+    "codigo": "ART-002",
+    "nombre": "Canasto Raíces",
+    "categoria": "Cestería",
+    "descripcion": "Canasto de fibras naturales con asas trenzadas. Ideal para organizar pequeños objetos. Diámetro: 28 cm.",
+    "precio": 15990,
+    "stock": 50,
+    "imagenNombre": "Canasto"
+  },
+  {
+    "codigo": "ART-003",
+    "nombre": "Telar Atardecer",
+    "categoria": "Textiles",
+    "descripcion": "Tapiz decorativo tejido con lana, formas geométricas y flecos. Medidas: 35 × 50 cm.",
+    "precio": 24990,
+    "stock": 50,
+    "imagenNombre": "Telar"
+  },
+  {
+    "codigo": "ART-004",
+    "nombre": "Cuenco Bosque",
+    "categoria": "Madera",
+    "descripcion": "Cuenco de madera tallada y terminación suave. Para decorar o guardar accesorios. Diámetro: 18 cm.",
+    "precio": 12990,
+    "stock": 50,
+    "imagenNombre": "Cuenco"
+  },
+  {
+    "codigo": "ART-005",
+    "nombre": "Aros Luna",
+    "categoria": "Accesorios",
+    "descripcion": "Aros de alambre de cobre trabajado a mano, con cuentas de color turquesa. Largo: 5 cm.",
+    "precio": 8990,
+    "stock": 50,
+    "imagenNombre": "Aros"
+  },
+  {
+    "codigo": "ART-006",
+    "nombre": "Taza Amanecer",
+    "categoria": "Cerámica",
+    "descripcion": "Taza de cerámica esmaltada con detalles pintados a mano. Capacidad: 300 ml.",
+    "precio": 9990,
+    "stock": 50,
+    "imagenNombre": "Taza"
+  },
+  {
+    "codigo": "ART-007",
+    "nombre": "Macramé Nido",
+    "categoria": "Textiles",
+    "descripcion": "Portamacetero anudado en cordón de algodón natural. Largo: 80 cm. Maceta de referencia no incluida.",
+    "precio": 14990,
+    "stock": 50,
+    "imagenNombre": "Macramé"
+  },
+  {
+    "codigo": "ART-008",
+    "nombre": "Tabla Encuentro",
+    "categoria": "Madera",
+    "descripcion": "Tabla de madera con mango y cordón para colgar. Terminación artesanal. Medidas: 30 × 18 cm.",
+    "precio": 17990,
+    "stock": 50,
+    "imagenNombre": "Tabla"
+  },
+  {
+    "codigo": "ART-009",
+    "nombre": "Pulsera Semilla",
+    "categoria": "Accesorios",
+    "descripcion": "Pulsera de cuentas de madera y detalles terracota, con cordón ajustable. Una pieza ligera para cada día.",
+    "precio": 5990,
+    "stock": 50,
+    "imagenNombre": "Pulsera"
+  },
+  {
+    "codigo": "ART-010",
+    "nombre": "Bandeja Trama",
+    "categoria": "Cestería",
+    "descripcion": "Bandeja redonda de fibra vegetal trenzada, con borde elevado. Diámetro: 32 cm.",
+    "precio": 19990,
+    "stock": 50,
+    "imagenNombre": "Bandeja"
+  }
+]
